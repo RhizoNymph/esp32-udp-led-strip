@@ -14,7 +14,7 @@ CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
 
 # Custom partition table with larger app partition (~4MB)
 CONFIG_PARTITION_TABLE_CUSTOM=y
-CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="<YOUR_DIRECTORY_HERE>/partitions.csv"
 
 # Reduce binary size - disable unused features
 CONFIG_COMPILER_OPTIMIZATION_SIZE=y
